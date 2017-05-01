@@ -1,0 +1,1 @@
+TODO Documentar como funcionan las bibliotecas que necesita la Stellaris
