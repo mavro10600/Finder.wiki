@@ -1,3 +1,24 @@
+Como usar el repositorio
+Creas tu cuenta y hacer un fork del repositorio que queramos usar.
+
+Primero, bueno, hay dos formas de usar github, una es directamente en el navegador. La opcion es crear un branch, darle un nombre y modificar lo que quieras. Lo siguiente seria darle en Create new pull request  donde describes los cambios hechos y luego te da la opcion de hacer  algo lamado Merge, Merge une la rama recién creada a la rama original (master) es decir los cambios realizados.
+Si no tienen permisos de colaboracion en el repositorio, tienen la opción de incluso hacer el pull request entre repositorios forkeados. 
+Si lo hacen en su lap, con ubuntu, y ya hicieron 
+$sudo apt-get install git
+Ahora en /home 
+$git config --global user.name "username"
+$git config --global user.email "email"
+Usando lo correspondiente a la cuenta que crearon
+
+Luego hacemos un git clone del repositorio que forkeamos,  digamos que si yo me llamo mavro, usariamos algo asi como
+$git clone https://github.com/mavro/Finder
+Y ahora usen el comando 
+$git remote add origin https://github.com/mavro/Finder
+Esto hace que los cambios realizados se suben al repositorio clonado. En realidad el proceso es diferente si hubieramos inicializado nosotros el repositorio. En este caso, lo clonamos.
+Ahora, lo mas impotante, la metodología de trabajo es que siempre que empiecen a trabajar en algo, usen el siguiente comando
+$git checkout branchname
+Esto crea un nuevo branch, llamado branchname. Ahora, comienzan a hacer sus cambios en el codigo
+
 **Documentación del repositorio**
 
 La carpeta llamada Energia tiene las bibliotecas necesarias para compilar los programas en la subcarpeta libraries, se tienen las bibliotecas para usar el dinamixel, para leer los encoders, la biblioteca Messenger es bastante importante.
