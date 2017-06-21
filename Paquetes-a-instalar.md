@@ -1,6 +1,6 @@
 ### Para el control remoto:
 
-ros-indigo-joy
+`ros-indigo-joy`
 
 ### Para la interface:
 
