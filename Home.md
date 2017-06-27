@@ -17,7 +17,8 @@ $git remote add origin https://github.com/mavro/Finder
 Esto hace que los cambios realizados se suben al repositorio clonado. En realidad el proceso es diferente si hubieramos inicializado nosotros el repositorio. En este caso, lo clonamos.
 Ahora, lo mas impotante, la metodología de trabajo es que siempre que empiecen a trabajar en algo, usen el siguiente comando
 
-Esta es la metodologia a seguir, el modelo es de repositorio cpmpartido
+Esta es la metodologia a seguir, el modelo es de repositorio cpmpartido, creo que existen otros, pero este es el mas parecido. En lugar de hacer push hacia el master siempre, creamos una rama (branch), sobre la cual vamos a trabajar, subimos dicha rama al repositorio y nos vamos a la p[agina de github del repo, ahi vemos el branch y hacemos pull request y posteriomente merge (la traduccion es algo como unir) a la rama princpal (master):
+
 Creating a new local branch and creating a pull request
 
     Update your master branch: git checkout master; git pull;
