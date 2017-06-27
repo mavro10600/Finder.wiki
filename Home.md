@@ -48,12 +48,19 @@ prueba_roboclaw
 **prueba_roboclaw_ros**
 	Este programa fue una primera version deun programa de control para el brazo, usando rosserial, sin embargo, es muuuuyyy lento, y la conexión es inestable, se traba mucho, y no permite usar en tiempo real el brazo. Sin embargo en su momento funcionó, quizás alguien que tenga tiempo puede revisar el programa y enconrar si moviendo algun parámetro se puede mejorar este problema. Yo, sospecho que es de sincronización de instrucciones. Actualmente se usa el programa prueba _roboclaw_serialnode que usa la biblioteca Messenger para funcionar, actualmente funciona bastante bien
 
-**prueba_robocaw_ros_1tarjeta**
+**prueba_roboclaw_ros_1tarjeta**
 	Este programa fue de debuggeo para el programa prueba_roboclaw_ros, actualmente no funciona bien
 
 **prueba_roboclaw_serialnode**
 	Este programa usa la biblioteca messenger para enviar todo por Serial, sin utilizar Rosserial, enla laptop, se usa otro programa en Python llamado launchpad_node_brazo que usa a su vez otra biblioteca llamada SerialDataGateway que permite convertir la comuncación serial de la Stellaris en tópicos de Ros y a su ves convertir tópicos a instrucciones para los controladores de los motores (roboclaw)
-	
+
+**encoder_digital.ino**
+**encoder_digital_rutina.ino**
+**encoder_digital_rutina_error_msg.ino**
+**traccion_stellaris.ino**
+**traccion_stellaris_digital.ino**
+
+
 **	**
 **catkin_et**
 
