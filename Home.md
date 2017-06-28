@@ -55,13 +55,20 @@ prueba_roboclaw
 	Este programa usa la biblioteca messenger para enviar todo por Serial, sin utilizar Rosserial, enla laptop, se usa otro programa en Python llamado launchpad_node_brazo que usa a su vez otra biblioteca llamada SerialDataGateway que permite convertir la comuncación serial de la Stellaris en tópicos de Ros y a su ves convertir tópicos a instrucciones para los controladores de los motores (roboclaw)
 
 **encoder_digital.ino**
+        Es el programa basico para hacer funcionar un encoder as5043 de manera digital usando una stellaris
+
 **encoder_digital_rutina.ino**
-**encoder_digital_rutina_error_msg.ino**
+        Este programa es para probar de manera digital varios encoders , digamos es un programa intermedio
+**encoder_digital_rutina_error_msg.ino** Este programa es para probar varios encoders de foma digital, muestra en el puerto serial a 9600 los valores de los encoders y un codigo de status de cada uno de los encoders conectados. Digamos que el uso de este programa es para probar los encoders solitos, si funcionan o no, sin usar ros, usando unicamente el monitor serial de l IDE.
+
+
 **traccion_stellaris.ino**
+Este es un programa que mueve la base, sin embargo es leyendo los encoders de forma analogica desde la roboclaw. Es un programa intermedio. Ya que se cambio a encoders digitales. Actualmente se cambio al programa traccion stellaris digital.ino
+
 **traccion_stellaris_digital.ino**
+Este es una copia del programa traccion digital, pero usando encoders digitales tanto para la parte de traccion como para los flippers. Este es el programa definitivo actual.
 
 
-**	**
 **catkin_et**
 
 Esta carpeta, es la de los programas de control usando ROS en la laptop
