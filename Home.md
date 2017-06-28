@@ -75,7 +75,7 @@ Esta carpeta, es la de los programas de control usando ROS en la laptop
 En /src/beginner_tutorials/scripts :
 Los programas mas importantes son:
 
-launchpad_node.py
+**launchpad_node.py**
 Este programa convierte los mensajes Seriales de la launchpad de la base a topicos en ROS y se suscribe a otros topicos de velocidad para convertirlos en comandos de control para los controladores Talon de la base, hayq ue modificarlo, junto con encoders.ino para la nueva base.
 
 **launchpad_node_brazo.py**
@@ -85,7 +85,7 @@ Hace lo mismo que el programa anterior, pero va con el programa prueba roboclaw_
 Este programa hace el control teleoperado de la base, usando el teclado
 
 
-**/src/teleoperation/src**
+**En /src/teleoperation/src**
 **encoders_values.txt**
 Este documento sirve para los valores de mapeo de los encoder lineales, se usa en el programa joint_state_publisher_node.cpp para convertir los valores de los encoders a radianes
 
