@@ -21,22 +21,22 @@ Esta es la metodologia a seguir, el modelo es de repositorio cpmpartido, creo qu
 
 Creating a new local branch and creating a pull request
 
-* Update your master branch: 
-`git checkout master`
-`git pull`
-* Create new local branch:
-`git checkout -b new_feature_branch`
-Do your work.
-* Commit your work 
-`git add my_work`
-`git commit -m "Issue #N Update to X Y Z"`
-* Update master 
-`git fetch --all`
-* Rebase to the tip of master
-`git rebase master`
-* Push local branch
-`git push origin new_feature_branch`
-* Create pull request on Github
+* Update your master branch:  
+`git checkout master`  
+`git pull`  
+* Create new local branch:  
+`git checkout -b new_feature_branch`  
+* Do your work.  
+* Commit your work   
+`git add my_work`  
+`git commit -m "Issue #N Update to X Y Z"`  
+* Update master   
+`git fetch --all`  
+* Rebase to the tip of master  
+`git rebase master`  
+* Push local branch  
+`git push origin new_feature_branch`  
+* Create pull request on Github  
 
 
 **Documentación del repositorio**
