@@ -1,0 +1,1 @@
+Primero revisar que ambas cpomputadoras esten en la misma red, la computadora de a bordo debe ser la Lenovo, o la laptop de Mauro, la direccion ip estatica de la Lenovo es 192.168.100.50 y la de la laptop de mauro es 192.168.100.51. Entonces, la computadora del operador es la Asus superpoderosa, en ella, abrimo una terminal Ctrl+Alt+T, bueno, abrimos varias, unas 8 o 9 . Para 
