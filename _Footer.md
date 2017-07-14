@@ -1,1 +1,1 @@
-Escrito y dirigido por Mavro Tarantino Films
+Escrito y dirigido por Mavro "Quentin Tarantino" Films
