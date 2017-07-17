@@ -18,3 +18,7 @@
 
 Install OpenCV
 http://www.samontab.com/web/2014/06/installing-opencv-2-4-9-in-ubuntu-14-04-lts/
+
+
+Para la Stellaris:
+http://mostlyanalog.blogspot.mx/2014/09/msp430arm-development-on-linux.html
