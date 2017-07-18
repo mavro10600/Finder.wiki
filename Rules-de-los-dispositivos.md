@@ -1,0 +1,7 @@
+ACTION=="add" ,ATTRS{idVendor}=="1cbe",ATTRS{idProduct}=="00fd",ATTRS{serial}=="0E10B947",SYMLINK+="stellaris-base"
+ACTION=="add" ,ATTRS{idVendor}=="1cbe",ATTRS{idProduct}=="00fd",ATTRS{serial}=="0E21B4DC",SYMLINK+="stellaris-brazo"
+ACTION=="add" ,ATTRS{idVendor}=="15d1",ATTRS{manufacturer}=="Hokuyo Data Flex for USB",SYMLINK+="hokuyo"
+ACTION=="add" ,ATTRS{idVendor}=="1cbe",ATTRS{idProduct}=="00fd",ATTRS{serial}=="0E21C4A2",SYMLINK+="stellaris-dynamixel"
+ACTION=="add", ATTRS{name}=="HD Pro Webcam C920",ATTRS{index}=="0", SYMLINK+="finderCamC920"
+ACTION=="add" ,ATTRS{idVendor}=="0403",ATTRS{idProduct}=="6001",ATTRS{manufacturer}=="FTDI",SYMLINK+="arduino-thermal"
+ACTION=="add" ,ATTRS{idVendor}=="1d6b",ATTRS{idProduct}=="0002",ATTRS{manufacturer}=="Linux 4.4.0-83-generic xhci-hcd",SYMLINK+="arduino-imu"
