@@ -34,7 +34,7 @@ guardamos y ejecutamos:
 
 `sudo /etc/init.d/udev restart`
 
-para comprobar que se agregó, reconectamos el dispositivo y listamos:
+para comprobar que se agregó, desconectamos y volvemos a conectar el dispositivo y listamos:
 
 `ls /dev`
 
